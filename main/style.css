@@ -1,0 +1,166 @@
+html, body {
+  height: 100%;
+  margin: 0;
+}
+body {
+    background-size: cover;
+    background-attachment: fixed;
+    background-position: center; 
+    background-repeat: no-repeat;
+    background-image: url("bg.jpg");
+}
+.header a {
+    color: rgb(249, 231, 174);
+    text-decoration: none;
+    font-size: 1.5em;
+}
+header {
+  display: flex;
+  flex-wrap: nowrap;
+  align-items: center;
+  justify-content: space-between;
+  padding: 20px 6vw;
+}
+nav {
+    display: flex;
+    gap: 40px;
+    flex-wrap: wrap; 
+    justify-content: center; 
+    gap: 12px 24px;
+}
+.one {
+    margin-top: 100px;
+}
+h1 {
+    color: rgb(251, 248, 240);
+    font: 6vw/1.5em "Agrave Pro", sans-serif;
+    font-size: 5vw; padding: 0 16px;
+    margin: 0;
+}
+.one-text {
+  color: rgb(217, 166, 127);
+  font: 1.5em/1.5 "Montserrat", sans-serif;   
+  letter-spacing: .12em;                   
+  text-transform: uppercase;                 
+  padding: 0 20px;
+}
+.two-text {
+    color:rgb(232, 218, 176);
+    font: 1.5em/1.5 "Montserrat", sans-serif;
+    margin-bottom: 30px;
+}
+.btn-outline {
+    color: rgb(212, 195, 146);
+    padding: 10px 20px;
+    border: 2px solid rgb(184, 164, 108);
+    border-radius: 20px;
+    text-decoration: none;
+    font-size: 16px;
+    position: relative;
+    margin-left: 20px;
+}
+.btn-filled {
+    background: linear-gradient(to right, rgb(171, 79, 68), rgb(175, 112, 2));
+    color: rgb(251, 248, 240);
+    padding: 10px 20px;
+    border-radius: 20px;
+    text-decoration: none;
+    font-size: 2em;
+}
+#ab {
+    text-decoration: underline;
+    text-decoration-color: rgb(207, 146, 40);
+}
+.experience-title {
+    color: rgb(246, 221, 178);
+    text-align: center;
+    font: 30px/20px "Montserrat", sans-serif;
+    margin-top: 10%;
+}
+ul {
+    list-style-type: none;
+    justify-content: center;
+    display: flex;
+    flex-direction: row;
+    color: rgb(246, 221, 178);
+}
+h3 {
+    color:rgb(222, 197, 154);
+    font: 2.5em/1.5 "Agrave Pro", sans-serif;
+}
+.features {
+  display: flex;
+  flex-wrap: nowrap;
+  justify-content: center;
+  gap: 60px;             
+  list-style: none;
+  padding: 0;
+  margin-bottom: 7%;
+}
+.feature {
+  position: relative;
+  text-align: center;
+  font: 16px/15px "Raleway", sans-serif;
+}
+.feature + .feature::before {
+  content: "";
+  position: absolute;
+  left: -30px;        
+  top: 50%;
+  transform: translateY(-50%);  
+  width: 1.5px;
+  height: 60px;          
+  background: #e8d3a5;
+}
+footer {
+    color: white;
+    text-align: center;
+    align-items: bottom;
+}
+.logo {
+    border-radius: 50%;
+}
+.logo-name {
+    font-size: 4em;
+    color: rgb(249, 231, 174);
+}
+.logo-tagline {
+    font-size: 1em;
+    color: rgb(249, 231, 174);
+    text-transform: uppercase;
+    justify-content: center;
+}
+ul p {
+    font-size: 1.5em;
+}
+@media (max-width: 800px) {
+  * { min-width: 0; overflow-wrap: break-word; }
+
+  header { flex-direction: column; gap: 12px; padding: 16px; text-align: center; }
+  header a { white-space: normal; }
+  nav { flex-wrap: wrap; justify-content: center; gap: 12px 24px; }
+  .btn-outline { margin-left: 0; }
+
+  .one, .one-text, .two-text {
+    width: auto;
+    max-width: 100%;
+    margin-left: 0;
+    margin-right: 0;
+    padding-left: 16px;
+    padding-right: 16px;
+  }
+  h1 { padding: 0 16px; }
+
+  .features { flex-direction: column; align-items: center; gap: 30px; }
+  .feature { flex: none; width: 100%; }
+  .feature::before { display: none; }
+  .feature h3 { margin: 10px 0; }
+}
+
+@media (max-width: 600px) {
+  .one { margin-top: 40px; }
+  .logo-name { font-size: 12vw; }
+  h1 { font-size: 10vw; }
+  .one-text, .two-text { font-size: 1.1em; }
+  h3 { font-size: 2em; }
+}
